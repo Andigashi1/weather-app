@@ -25,9 +25,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}
       >
-        {children}
+        <h1 className="text-center text-4xl font-bold uppercase py-2">the weather app</h1>
+        <div className="grow flex flex-col justify-center">{children}</div>
       </body>
     </html>
   );
